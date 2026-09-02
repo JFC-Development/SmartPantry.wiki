@@ -1,1 +1,5 @@
-.
+- buscar un producto  
+- agregarlo a la despensa  
+- consumir una cantidad  
+- consultar próximos vencimientos
+- actualizar preferencias"

@@ -3,7 +3,7 @@
 - consumir una cantidad  
 - consultar próximos vencimientos
 - actualizar preferencias
-
+```mermaid
 classDiagram
 
     namespace Usuario_Aggregate {
@@ -85,3 +85,4 @@ classDiagram
     class ProductoManager {
         <<DomainService>>
     }
+```

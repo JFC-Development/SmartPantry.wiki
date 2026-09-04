@@ -18,6 +18,8 @@ Domain: Contiene el modelo de negocio y sus reglas puras.
 
 EntityFrameworkCore: Resuelve toda la persistencia y el acceso a datos.
 
-### Ventaja principal: Menor complejidad general para desarrollar, probar y desplegar de forma integrada durante toda la cursada.
+### Ventaja principal:
+Menor complejidad general para desarrollar, probar y desplegar de forma integrada durante toda la cursada.
 
-### Riesgo principal: El acoplamiento interno que puede generarse si no se respetan de manera estricta las responsabilidades de cada capa.
+### Riesgo principal:
+El acoplamiento interno que puede generarse si no se respetan de manera estricta las responsabilidades de cada capa.

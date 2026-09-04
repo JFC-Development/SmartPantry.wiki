@@ -4,6 +4,5 @@
 - consultar próximos vencimientos
 - actualizar preferencias"
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/fb5149c2-5a78-41f6-aed9-0d4b78c652fe" alt="Diagrama Conceptual" width="75%">
+  <img src="https://github.com/user-attachments/assets/270728f4-4ed7-4087-a803-4f790c2a9684" alt="Diagrama Conceptual" width="75%">
 </p>
-

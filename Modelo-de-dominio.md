@@ -3,6 +3,84 @@
 - consumir una cantidad  
 - consultar próximos vencimientos
 - actualizar preferencias"
-<p align="center">
-  <img src="https://github.com/user-attachments/assets/270728f4-4ed7-4087-a803-4f790c2a9684" alt="Diagrama Conceptual" width="75%">
-</p>
+classDiagram
+
+    namespace Usuario_Aggregate {
+        class Usuario {
+            <<AggregateRoot>>
+            +Guid id
+            +String nombreVisible
+            +String correo
+        }
+        class PerfilAlimentario {
+            <<Entity>>
+            +Boolean mostrarAlertas
+        }
+        class AlergenoAVigilar {
+            <<ValueObject>>
+            +String nombre
+        }
+    }
+    Usuario "1" *-- "1" PerfilAlimentario
+    PerfilAlimentario "1" *-- "*" AlergenoAVigilar
+
+    namespace Producto_Aggregate {
+        class Producto {
+            <<AggregateRoot>>
+            +String codigoBarras
+            +String nombre
+            +String marca
+            +String ingredientes
+            +String alergenos
+        }
+    }
+
+    namespace Despensa_Aggregate {
+        class Despensa {
+            <<AggregateRoot>>
+            +Guid usuarioId
+        }
+        class ItemDespensa {
+            <<Entity>>
+            +Date fechaVencimiento
+            +Boolean consumido
+        }
+        class Cantidad {
+            <<ValueObject>>
+            +Decimal valor
+            +String unidad
+        }
+        class NotaPrivada {
+            <<Entity>>
+            +String contenido
+            +Date fechaCreacion
+        }
+    }
+    Despensa "1" *-- "*" ItemDespensa
+    ItemDespensa "1" *-- "1" Cantidad
+    ItemDespensa "1" *-- "*" NotaPrivada
+
+    ItemDespensa "*" --> "1" Producto : hace referencia a >
+
+    
+    class PerfilAppService {
+        <<ApplicationService>>
+    }
+    class DespensaAppService {
+        <<ApplicationService>>
+    }
+    class ProductoAppService {
+        <<ApplicationService>>
+    }
+    class IUsuarioRepository {
+        <<Repository>>
+    }
+    class IProductoRepository {
+        <<Repository>>
+    }
+    class IDespensaRepository {
+        <<Repository>>
+    }
+    class ProductoManager {
+        <<DomainService>>
+    }

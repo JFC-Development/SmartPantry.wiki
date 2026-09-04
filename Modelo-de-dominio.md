@@ -86,3 +86,14 @@ classDiagram
         <<DomainService>>
     }
 ```
+Una cantidad o valor numérico de un ítem en la despensa no puede ser negativa ni menor a cero.
+
+Solo el usuario propietario puede leer, modificar o eliminar los ítems y las notas privadas de su propia despensa.
+
+Un producto interno no puede duplicarse; cada registro se identifica de manera única por su código de barras externo.
+
+Las advertencias alimentarias solo se generan y comunican utilizando la información de ingredientes o alérgenos que esté disponible en el producto; si esos datos faltan, el resultado se marca como no verificable.
+
+Un producto externo consultado solo se persiste de manera interna si el usuario decide agregarlo, evitando duplicaciones para un mismo código de barras.
+
+Las métricas de las llamadas a la API externa registran duración y tipo, excluyendo por completo los datos sensibles de autenticación o el contenido completo de la respuesta de los logs.

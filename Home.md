@@ -1,6 +1,6 @@
 Welcome to the SmartPantry wiki!
 
-Página de modelo de dominio
+###Modelo de Dominio
 https://github.com/JFC-Development/SmartPantry/wiki/Modelo-de-dominio
 
 Página de Arquitectura y despliegue

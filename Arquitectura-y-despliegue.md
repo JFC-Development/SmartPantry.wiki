@@ -23,3 +23,11 @@ Menor complejidad general para desarrollar, probar y desplegar de forma integrad
 
 ### Riesgo principal:
 El acoplamiento interno que puede generarse si no se respetan de manera estricta las responsabilidades de cada capa.
+
+´´´ MERMAID graph TD
+    Angular[Angular] -->|HTTP / REST| HttpApi[HttpApi/Host]
+    HttpApi --> Application[Application]
+    Application --> Domain[Domain]
+    Application --> OFF[Open Food Facts]
+    Application --> EF[EntityFrameworkCore]
+    EF --> DB[Base de datos]´´´

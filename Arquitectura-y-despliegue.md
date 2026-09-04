@@ -31,4 +31,4 @@ graph TD
     Application --> Domain[Domain]
     Application --> OFF[Open Food Facts]
     Application --> EF[EntityFrameworkCore]
-    EF --> DB[Base de datos]´´´
+    EF --> DB[Base de datos] ´´´

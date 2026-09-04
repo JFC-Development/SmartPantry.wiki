@@ -32,3 +32,22 @@ graph TD
     Application --> OFF[Open Food Facts]
     Application --> EF[EntityFrameworkCore]
     EF --> DB[Base de datos]
+```
+```mermaid
+flowchart TB
+ subgraph DispositivoUsuario["Dispositivo del Usuario"]
+        Navegador["Navegador Web <br>(Interfaz Angular)"]
+  end
+ subgraph ServidorAplicacion["Servidor de Aplicación"]
+        Backend["Backend ASP.NET Core <br>(Monolito en Capas / ABP.io)"]
+  end
+ subgraph ServidorBD["Servidor de Base de Datos"]
+        BD[("Base de Datos <br>(SQL Server)")]
+  end
+ subgraph SistemaExterno["Sistema Externo"]
+        OFF["Open Food Facts"]
+  end
+    Navegador -- HTTPS --> Backend
+    Backend -- Conexión BD --> BD
+    Backend -- HTTPS --> OFF
+```
